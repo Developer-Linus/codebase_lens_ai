@@ -1,0 +1,13 @@
+[project]
+name = "codebaselens_ai"
+version = "0.1.0"
+description = "CodebaseLens transforms codebases into live graphs, enabling deep insights into dependencies, execution flows, and system impact using Jac-powered intelligence."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "byllm>=0.6.1",
+    "jac-client>=0.3.10",
+    "jac-mcp>=0.1.8",
+    "jaclang>=0.13.3",
+    "pre-commit>=4.5.1",
+]
